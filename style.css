@@ -7,6 +7,7 @@ body {
   background-color: antiquewhite;
   height: 100vh;
   display: flex;
+  gap: 20px;
   justify-content: center;
   align-items: center;
 }
@@ -17,5 +18,59 @@ body {
   flex-wrap: wrap;
   width: 600px;
   height: 600px;
-  border: 1px solid gray;
+  border: 1px solid black;
+}
+
+.settings {
+  display: flex;
+  flex-direction: column;
+  width: 200px;
+  height: 600px;
+  border: 1px solid black;
+}
+
+.color-tile, button {
+  border-top: 1px solid black;
+  border-bottom: 1px solid black;
+  flex: 1;
+}
+
+.color-tile#red{
+  background-color: red;
+}
+
+.color-tile#orange {
+  background-color: orange;
+}
+
+.color-tile#yellow {
+  background-color: yellow;
+}
+
+.color-tile#green {
+  background-color: green;
+}
+
+.color-tile#blue {
+  background-color: blue;
+}
+
+.color-tile#indigo {
+  background-color: indigo;
+}
+
+.color-tile#violet {
+  background-color: violet;
+}
+
+.color-tile#gray {
+  background-color: gray;
+}
+
+.color-tile#black {
+  background-color: black;
+}
+
+.highlighted {
+  border: 3px solid black;
 }
